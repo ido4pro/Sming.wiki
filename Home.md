@@ -5,7 +5,6 @@
 * [Windows](Windows-Quickstart)
 * [Linux](Linux-Quickstart)
 * [MacOS](MacOS-Quickstart)
-
 * [Docker](Docker-Quickstart)
 
 ## Information
