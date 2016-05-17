@@ -45,7 +45,16 @@ http://localhost:10080
 
 [![C9 screenshot example](images/c9-1.png)](images/c9-1.png)
 
+```shell
+cd /opt/sming
+make
+```
 
+```shell
+cd /opt/sming/samples/Basic_Blink
+make
+make flash
+```
 
 
 
