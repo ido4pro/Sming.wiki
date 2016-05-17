@@ -43,9 +43,7 @@ cd /opt/sming/docker/ && docker-compose -f sming-ide.yml up -d
 
 http://localhost:10080
 
-![https://github.com/SmingHub/Sming/wiki/images/c9-1.png](IDE)
-
-[![ESP8266 Blink example](images/c9-1.png)](images/Blink.JPG)
+[![C9 screenshot example](images/c9-1.png)](images/c9-1.png)
 
 
 
