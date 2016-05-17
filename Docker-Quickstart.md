@@ -43,6 +43,8 @@ cd /opt/sming/docker/ && docker-compose -f sming-ide.yml up -d
 
 http://localhost:10080
 
+![https://github.com/SmingHub/Sming/wiki/images/C9-1.jpg](IDE)
+
 
 
 
