@@ -12,6 +12,11 @@ Visit the official [Docker Compose Installation Page](https://docs.docker.com/co
 
 ## Start your container
 
+```shell
+cd /opt/sming/docker/ && docker-compose -f sming-ide.yml up -d
+
+```
+
 
 
 
